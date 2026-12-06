@@ -668,7 +668,7 @@ a.link_TNyK-N {
 
 @container style(--shine-indicator: true) {
     .form_z_gUBg:not(:has(.typing_U9Tvvz))::before {
-        content: "no one is typing :(";
+        content: " ";
         font-size: 14px;
         color: var(--text-strong);
         height: 14px;
